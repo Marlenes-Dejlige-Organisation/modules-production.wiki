@@ -9,30 +9,15 @@ displayErrorMessage(message): Denne funktion viser en fejlbesked på skærmen, h
 # 2. Valideringsfunktion (validation.js):
 
 validateUser(username, password): Denne funktion bruges til at validere brugernavne og adgangskoder ved at sfetche fra dette API: https://dummyjson.com/users
-// Valideringsfunktion til at kontrollere, om brugernavnet og adgangskoden er gyldige
-function validateUser(username, password) {
-  // Antagninger: Brugerdata er gemt i en array kaldet 'userList'
+
+  // der er brug for at: Brugerdata er gemt i en array kaldet 'userList'
 
   // Loop gennem brugerlisten for at finde en matchende bruger
-  for (let i = 0; i < userList.length; i++) {
-    const user = userList[i];
-
-    // Sammenlign indtastet brugernavn med brugernavnet i brugerlisten
-    if (user.username === username) {
-      // Hvis brugernavnet matcher, skal vi kontrollere adgangskoden
-      if (user.password === password) {
-        // Brugernavn og adgangskode er gyldige
-        return { isValid: true, user: user };
-      } else {
-        // Forkert adgangskode
-        return { isValid: false, message: "Forkert adgangskode" };
-      }
-    }
-  }
-
-  // Hvis vi når herhen, blev der ikke fundet nogen matchende bruger
-  return { isValid: false, message: "Brugeren blev ikke fundet" };
-}
+  // Sammenlign indtastet brugernavn med brugernavnet i brugerlisten
+  // Hvis brugernavnet matcher, skal vi kontrollere adgangskoden
+  //hvis Brugernavn og adgangskode er gyldige = adgang til siden
+  // Forkert adgangskode = message til bruger under form: "Forkert adgangskode"
+  // Hvis vi når herhen, blev der ikke fundet nogen matchende bruger. message på siden: "Brugeren blev ikke fundet"
 
 
 # 3. Hjælpefunktioner (helpers.js):
