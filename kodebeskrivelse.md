@@ -10,14 +10,14 @@ displayErrorMessage(message): Denne funktion viser en fejlbesked på skærmen, h
 
 validateUser(username, password): Denne funktion bruges til at validere brugernavne og adgangskoder ved at sfetche fra dette API: https://dummyjson.com/users
 
-  // der er brug for at: Brugerdata er gemt i en array kaldet 'userList'
+## * ##   // der er brug for at: Brugerdata er gemt i en array kaldet 'userList'
 
-  // Loop gennem brugerlisten for at finde en matchende bruger
-  // Sammenlign indtastet brugernavn med brugernavnet i brugerlisten
-  // Hvis brugernavnet matcher, skal vi kontrollere adgangskoden
-  //hvis Brugernavn og adgangskode er gyldige = adgang til siden
-  // Forkert adgangskode = message til bruger under form: "Forkert adgangskode"
-  // Hvis vi når herhen, blev der ikke fundet nogen matchende bruger. message på siden: "Brugeren blev ikke fundet"
+## * ##   // Loop gennem brugerlisten for at finde en matchende bruger
+## * ##   // Sammenlign indtastet brugernavn med brugernavnet i brugerlisten
+## * ##   // Hvis brugernavnet matcher, skal vi kontrollere adgangskoden
+## * ##   //hvis Brugernavn og adgangskode er gyldige = adgang til siden
+## * ##   // Forkert adgangskode = message til bruger under form: "Forkert adgangskode"
+## * ##   // Hvis vi når herhen, blev der ikke fundet nogen matchende bruger. message på siden: "Brugeren blev ikke fundet"
 
 
 # 3. Hjælpefunktioner (helpers.js):
