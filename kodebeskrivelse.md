@@ -8,18 +8,17 @@ displayErrorMessage(message): Denne funktion viser en fejlbesked på skærmen, h
 
 
 *  // Opret et formular-element
-*   // Opret inputfelt til brugernavn
-*   // Opret inputfelt til adgangskode
-*   // Opret en login-knap
-*   // Tilføj eventlistener til login-formularen
-*     // Hent værdier fra inputfelterne
-*     // Kald valideringsfunktionen
-*   // Tilføj inputfelter og knap til formen
-*   // Tilføj login-formularen til dokumentet (f.eks. til en div med id 'login-container')
-* // Funktion til at vise fejlbeskeder
-*   // Opret et fejlmeddelelseselement (f.eks. en <p> eller <div>)
-*   // Tilføj fejlmeddelelsen til login-skærmen
-
+*  // Opret inputfelt til brugernavn
+*  // Opret inputfelt til adgangskode
+*  // Opret en login-knap
+*  // Tilføj eventlistener til login-formularen
+*  // Hent værdier fra inputfelterne
+*  // Kald valideringsfunktionen
+*  // Tilføj inputfelter og knap til formen
+*  // Tilføj login-formularen til dokumentet (f.eks. til en div med id 'login-container')
+*  // Funktion til at vise fejlbeskeder
+*  // Opret et fejlmeddelelseselement (f.eks. en <p> eller <div>)
+*  // Tilføj fejlmeddelelsen til login-skærmen
 
 
 # 2. Valideringsfunktion (validation.js):
