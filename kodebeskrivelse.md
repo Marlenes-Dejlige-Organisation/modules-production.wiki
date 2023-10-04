@@ -18,6 +18,9 @@ initApp(): Denne funktion initialiserer applikationen og håndterer navigationen
 
 handleValidationResult(result): Afhængigt af valideringsresultatet, skal denne funktion træffe beslutning om, hvorvidt brugeren skal omdirigeres til userlist-siden eller vises en fejlbesked på login-skærmen.
 
+# 5. ErrorHandler.js
+
+
 
 
 
