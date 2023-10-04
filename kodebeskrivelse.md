@@ -8,7 +8,8 @@ displayErrorMessage(message): Denne funktion viser en fejlbesked på skærmen, h
 
 # 2. Valideringsfunktion (validation.js):
 
-validateUser(username, password): Denne funktion bruges til at validere brugernavne og adgangskoder ved at sammenligne dem med brugerdataene på userlist-siden.
+validateUser(username, password): Denne funktion bruges til at validere brugernavne og adgangskoder ved at sfetche fra dette API: https://dummyjson.com/users
+
 # 3. Hjælpefunktioner (helpers.js):
 
 Dette modul kan indeholde eventuelle hjælpefunktioner, der kræves af de andre moduler, f.eks. funktioner til at formatere data eller håndtere DOM-elementer.
